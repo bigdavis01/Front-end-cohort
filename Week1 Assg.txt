@@ -1,0 +1,10 @@
+                          RESEARCH AND REFLECTION
+What websites or web application do I used regularly?
+       The web application I used regularly is “Telipress app” used for all sort of telecommunication services and more. It’s a well-designed app for me because it makes transactions seamless and smooth. It’s developed by A D E developers.
+       What makes it to be effective is that its well interactive and well straightforward to navigate. Its designed in such a way that the security feature and the customer support feature can be well implemented. And as well its well responsive.
+       What I am hoping to build by the end of this cohort is to be able to build different responsive and well interactive websites and web applications such as the e-commerce and so on.
+       The aspect of the front-end I am most excited to learn about is the JavaScript, cause it deals with how the codes interact. And as well it makes me nervous likewise CSS.
+       
+       EXPLORATION EXERCISE
+             Well, I visited websites like telipress, w3school, and FUTA, And I inspected it. What I found confusing and interesting at the same time is how the <script> element was being styled. 
+
